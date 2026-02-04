@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Para ti, Esika 💖</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Poppins:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Overlay de sonido (100% seguro) -->
+<div id="soundOverlay">
+  <div class="soundBox">
+    <p>💖 Toca para comenzar 💖</p>
+    <button onclick="activarSonido()">Activar sonido 🎵</button>
+  </div>
+</div>
+
+<audio id="musica" loop preload="auto">
+  <source src="musica.mp3" type="audio/mpeg">
+</audio>
+
+<!-- Ventana 1 -->
+<div class="window active" id="inicio">
+  <div class="title-bar">💻 Archivo</div>
+  <div class="content">
+    <p>📂 Abrir archivo o video</p>
+    <button onclick="iniciar()">Abrir</button>
+  </div>
+</div>
+
+<!-- Ventana 2 -->
+<div class="window" id="pregunta">
+  <div class="title-bar">💘 Pregunta importante</div>
+  <div class="content">
+    <h2>¿Quieres ser mi San Valentín? 💖</h2>
+    <p>No acepto respuesta como NO 😌</p>
+
+    <button onclick="aceptar()">Sí acepto 💞</button>
+    <button onclick="rechazar()">No acepto ❌</button>
+
+    <p id="error"></p>
+  </div>
+</div>
+
+<!-- Ventana final -->
+<div class="window" id="final">
+  <div class="content final">
+    <img src="foto_esika.jpg" class="foto-final" alt="Nosotros">
+    <h1>Te amo mi Esika 💕</h1>
+    <p>Cada día contigo es especial</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
